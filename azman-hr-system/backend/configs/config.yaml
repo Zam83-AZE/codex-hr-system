@@ -1,0 +1,19 @@
+database:
+  host: "localhost"
+  port: 3306
+  user: "your_db_user"
+  password: "your_db_password"
+  name: "azman_hr_system"
+
+server:
+  port: 8080
+  read_timeout: 10
+  write_timeout: 10
+
+auth:
+  jwt_secret: "your_jwt_secret"
+  token_expiration: "24h"
+
+logging:
+  level: "info"
+  file: "logs/app.log"
